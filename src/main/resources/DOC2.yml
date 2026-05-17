@@ -1,0 +1,10 @@
+md running spring boot application using docker:
+
+  1.first check some cmd kubernaties
+  url-https://docs.docker.com/guides/kube-deploy/
+  
+  2.setup the kubernetes dashbord
+  url-https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/
+  
+  3.setUp Helm
+  https://helm.sh/docs/

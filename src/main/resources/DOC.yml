@@ -1,0 +1,39 @@
+#Deplye on the docker
+#  Windows PowerShell
+#  Copyright (C) Microsoft Corporation. All rights reserved.
+#
+#  Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+#
+#  PS C:\WINDOWS\system32> kubectl get deployments
+#  No resources found in default namespace.
+#  PS C:\WINDOWS\system32> kubectl get services
+#  NAME         TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)   AGE
+#  kubernetes   ClusterIP   10.96.0.1    <none>        443/TCP   3h33m
+#  PS C:\WINDOWS\system32> kubectl get repicaset
+#error: the server doesn't have a resource type "repicaset"
+#  PS C:\WINDOWS\system32> kubectl get replicaset
+#  No resources found in default namespace.
+#  PS C:\WINDOWS\system32> cd C:\Users\Dell\Desktop\Kubernaties\SpringBootUsingBUILDPACKDocker\Loan\src\main\resources
+#  PS C:\Users\Dell\Desktop\Kubernaties\SpringBootUsingBUILDPACKDocker\Loan\src\main\resources> kubectl apply -f deployment.yml
+#  deployment.apps/loan-deployment created
+#  service/loan-service created
+#  deployment.apps/mysql-deployment created
+#  service/mysql-service created
+#  PS C:\Users\Dell\Desktop\Kubernaties\SpringBootUsingBUILDPACKDocker\Loan\src\main\resources> kubectl get deployments
+#  NAME               READY   UP-TO-DATE   AVAILABLE   AGE
+#  loan-deployment    1/1     1            1           31s
+#  mysql-deployment   0/1     1            0           31s
+#  PS C:\Users\Dell\Desktop\Kubernaties\SpringBootUsingBUILDPACKDocker\Loan\src\main\resources> kubectl get services
+#  NAME            TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)          AGE
+#  kubernetes      ClusterIP   10.96.0.1        <none>        443/TCP          3h39m
+#  loan-service    NodePort    10.104.147.23    <none>        7777:30777/TCP   74s
+#  mysql-service   ClusterIP   10.102.166.223   <none>        3306/TCP         74s
+#  PS C:\Users\Dell\Desktop\Kubernaties\SpringBootUsingBUILDPACKDocker\Loan\src\main\resources> kubectl get replicaset
+#  NAME                          DESIRED   CURRENT   READY   AGE
+#  loan-deployment-6f6644fdd     1         1         1       2m9s
+#  mysql-deployment-5c6458f84f   1         1         0       2m9s
+#  PS C:\Users\Dell\Desktop\Kubernaties\SpringBootUsingBUILDPACKDocker\Loan\src\main\resources> kubectl get pods
+#  NAME                                READY   STATUS              RESTARTS      AGE
+#  loan-deployment-6f6644fdd-jblzg     0/1     Error               1 (81s ago)   2m43s
+#  mysql-deployment-5c6458f84f-nz6fl   0/1     ContainerCreating   0             2m43s
+#  PS C:\Users\Dell\Desktop\Kubernaties\SpringBootUsingBUILDPACKDocker\Loan\src\main\resources>
